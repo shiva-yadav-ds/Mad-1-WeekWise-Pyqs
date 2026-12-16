@@ -12,5 +12,5 @@ The 12 week PDFs are in `output/pdf/`. The syllabus-based source/question mappin
 
 The final website, PDFs, syllabus, mapping and verification notes are retained.
 
-The current selection contains 725 representative questions; 319 repeated variants are excluded. Their retained representatives and reasons are listed in the mapping.
+The current selection contains 822 representative questions; 328 repeated variants are excluded. Their retained representatives and reasons are listed in the mapping.
 # Mad-1-WeekWise-Pyqs

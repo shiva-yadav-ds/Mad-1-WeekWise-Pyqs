@@ -6,18 +6,18 @@
 const WEEKS_DATA = [
   { id: 1, name: "Week-1", pdf: "output/pdf/Application_Development_1_week_1_QP.pdf", size: "4 MB" },
   { id: 2, name: "Week-2", pdf: "output/pdf/Application_Development_1_week_2_QP.pdf", size: "19 MB" },
-  { id: 3, name: "Week-3", pdf: "output/pdf/Application_Development_1_week_3_QP.pdf", size: "32 MB" },
-  { id: 4, name: "Week-4", pdf: "output/pdf/Application_Development_1_week_4_QP.pdf", size: "27 MB" },
-  { id: 5, name: "Week-5", pdf: "output/pdf/Application_Development_1_week_5_QP.pdf", size: "42 MB" },
-  { id: 6, name: "Week-6", pdf: "output/pdf/Application_Development_1_week_6_QP.pdf", size: "21 MB" },
+  { id: 3, name: "Week-3", pdf: "output/pdf/Application_Development_1_week_3_QP.pdf", size: "35 MB" },
+  { id: 4, name: "Week-4", pdf: "output/pdf/Application_Development_1_week_4_QP.pdf", size: "29 MB" },
+  { id: 5, name: "Week-5", pdf: "output/pdf/Application_Development_1_week_5_QP.pdf", size: "46 MB" },
+  { id: 6, name: "Week-6", pdf: "output/pdf/Application_Development_1_week_6_QP.pdf", size: "24 MB" },
   { id: 7, name: "Week-7", pdf: "output/pdf/Application_Development_1_week_7_QP.pdf", size: "2 MB" },
-  { id: 8, name: "Week-8", pdf: "output/pdf/Application_Development_1_week_8_QP.pdf", size: "6 MB" },
-  { id: 9, name: "Week-9", pdf: "output/pdf/Application_Development_1_week_9_QP.pdf", size: "676 KB" },
-  { id: 10, name: "Week-10", pdf: "output/pdf/Application_Development_1_week_10_QP.pdf", size: "9 MB" },
-  { id: 11, name: "Week-11", pdf: "output/pdf/Application_Development_1_week_11_QP.pdf", size: "340 KB" },
+  { id: 8, name: "Week-8", pdf: "output/pdf/Application_Development_1_week_8_QP.pdf", size: "7 MB" },
+  { id: 9, name: "Week-9", pdf: "output/pdf/Application_Development_1_week_9_QP.pdf", size: "678 KB" },
+  { id: 10, name: "Week-10", pdf: "output/pdf/Application_Development_1_week_10_QP.pdf", size: "10 MB" },
+  { id: 11, name: "Week-11", pdf: "output/pdf/Application_Development_1_week_11_QP.pdf", size: "339 KB" },
   { id: 12, name: "Week-12", pdf: "output/pdf/Application_Development_1_week_12_QP.pdf", size: "2 MB" }
 ];
-const PDF_VERSION = "4ccdccd2b04c";
+const PDF_VERSION = "a12ae8c4e6dd";
 const pdfUrl = week => `${week.pdf}?v=${PDF_VERSION}`;
 
 // App State

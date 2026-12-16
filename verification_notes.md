@@ -1,27 +1,34 @@
-# APP DEV-1 verification — 17 November 2026
+# APP DEV-1 verification — 17 November 2026, updated 16 December 2026
+
+## Audit — 16 December 2026
+
+- All 590 retained questions from 2023 onward were matched to the official papers: answer keys, option counts, types and numerical answers agree. Text was compared word by word; two errors were fixed (S06 Q19, S39 Q4).
+- 97 missing questions were added from ten official papers (S47–S56), converted from the papers' own text and images and checked against page crops. 9 further questions were not added because they repeat existing ones.
+- PDFs are rebuilt in LaTeX from the existing content with the same styling; every existing question block is unchanged apart from its number and the two fixes. Exams run newest first.
+
 
 ## Selection and coverage
 
-Original corpus: 1,044 questions and 4,120 options from 46 papers. Retained: **725 questions and 2,877 options**. Removed: **319 repeated variants**, including exact repeats and questions changing only numbers or names without changing the solution pattern.
+Original corpus: 1,150 questions and 4,526 options from 56 papers. Retained: **822 questions and 3,246 options**. Removed: **328 repeated variants**, including exact repeats and questions changing only numbers or names without changing the solution pattern.
 
 The mapping MD records each retained source/question/week and each excluded variant with its representative and reason. Distinct logic, edge cases and response methods were retained. Similarity candidates were reviewed rather than automatically discarded.
 
-Final output: 12 PDFs, 766 pages. Week 6 is complete with 62 selected questions and 90 pages.
+Final output: 12 PDFs, 857 pages.
 
 | Week | Questions | Options | Pages |
 |---|---:|---:|---:|
-| 1 | 72 | 272 | 47 |
-| 2 | 86 | 332 | 99 |
-| 3 | 106 | 429 | 132 |
-| 4 | 96 | 382 | 97 |
-| 5 | 148 | 596 | 161 |
-| 6 | 62 | 250 | 90 |
-| 7 | 19 | 68 | 19 |
-| 8 | 49 | 197 | 41 |
-| 9 | 10 | 40 | 10 |
-| 10 | 43 | 174 | 42 |
+| 1 | 79 | 292 | 49 |
+| 2 | 93 | 361 | 103 |
+| 3 | 124 | 501 | 152 |
+| 4 | 113 | 451 | 119 |
+| 5 | 170 | 677 | 180 |
+| 6 | 69 | 278 | 98 |
+| 7 | 22 | 77 | 21 |
+| 8 | 56 | 225 | 46 |
+| 9 | 11 | 44 | 11 |
+| 10 | 50 | 199 | 49 |
 | 11 | 12 | 48 | 10 |
-| 12 | 22 | 89 | 18 |
+| 12 | 23 | 93 | 19 |
 
 ## Verification completed
 
@@ -33,7 +40,7 @@ Final output: 12 PDFs, 766 pages. Week 6 is complete with 62 selected questions 
 - Body typography remains Latin Modern Roman, 10.909 PDF points (LaTeX 11pt), matching the supplied reference. Source-image text retains its own typography.
 - All PDFs retain double-border week headings, short exam labels and `Shiva(25f1000035)` at bottom right on every page. The unwanted disclaimer is absent.
 - Site checks passed for 13 HTML pages, links, anchors, selected counts and 12 PDF targets. JavaScript syntax and simulated desktop/mobile viewer navigation/download/deep-link tests passed.
-- All 12 versioned HTTP PDF responses match final local files byte-for-byte. PDF cache version: `4ccdccd2b04c`.
+- All 12 versioned HTTP PDF responses match final local files byte-for-byte. PDF cache version: `a12ae8c4e6dd`.
 
 ## Limits
 

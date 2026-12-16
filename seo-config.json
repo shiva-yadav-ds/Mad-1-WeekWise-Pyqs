@@ -4,7 +4,7 @@
       "id": 1,
       "topic": "Web foundations and performance",
       "count": 72,
-      "summary": "72 representative questions mapped to Week 1, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "79 representative questions mapped to Week 1, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "Client-server/P2P architecture, MVC and protocols",
         "URLs, networks, bandwidth and latency",
@@ -20,7 +20,7 @@
       "id": 2,
       "topic": "HTML, CSS and information representation",
       "count": 86,
-      "summary": "86 representative questions mapped to Week 2, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "93 representative questions mapped to Week 2, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "HTML structure and CSS selectors/cascade/layout",
         "Markup and information representation",
@@ -36,7 +36,7 @@
       "id": 3,
       "topic": "Presentation layer and Jinja2",
       "count": 106,
-      "summary": "106 representative questions mapped to Week 3, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "124 representative questions mapped to Week 3, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "Python formatting and command-line inputs supporting views",
         "Jinja2 expressions, filters, loops and inheritance",
@@ -52,7 +52,7 @@
       "id": 4,
       "topic": "Databases and SQLAlchemy models",
       "count": 96,
-      "summary": "96 representative questions mapped to Week 4, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "113 representative questions mapped to Week 4, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "SQLite, SQL and database design",
         "SQLAlchemy models, keys and relationships",
@@ -68,7 +68,7 @@
       "id": 5,
       "topic": "Flask controllers and routing",
       "count": 148,
-      "summary": "148 representative questions mapped to Week 5, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "170 representative questions mapped to Week 5, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "Flask application setup and routes",
         "HTTP request/response handling and redirects",
@@ -84,7 +84,7 @@
       "id": 6,
       "topic": "APIs and REST",
       "count": 62,
-      "summary": "62 representative questions mapped to Week 6, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "69 representative questions mapped to Week 6, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "REST architectural constraints and resource design",
         "API methods, status codes and JSON exchange",
@@ -100,7 +100,7 @@
       "id": 7,
       "topic": "Backend systems and application state",
       "count": 19,
-      "summary": "19 representative questions mapped to Week 7, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "22 representative questions mapped to Week 7, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "Backend memory/storage and server processing",
         "Application state, cookies and sessions",
@@ -116,7 +116,7 @@
       "id": 8,
       "topic": "Application frontend and interaction",
       "count": 49,
-      "summary": "49 representative questions mapped to Week 8, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "56 representative questions mapped to Week 8, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "Forms, input handling and validation",
         "JavaScript, DOM and browser events",
@@ -132,7 +132,7 @@
       "id": 9,
       "topic": "Application security",
       "count": 10,
-      "summary": "10 representative questions mapped to Week 9, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "11 representative questions mapped to Week 9, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "Authentication and authorization",
         "Passwords, encryption and transport security",
@@ -148,7 +148,7 @@
       "id": 10,
       "topic": "Testing and debugging",
       "count": 43,
-      "summary": "43 representative questions mapped to Week 10, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "50 representative questions mapped to Week 10, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "Unit, integration, system and regression tests",
         "Pytest and Flask test clients",
@@ -180,7 +180,7 @@
       "id": 12,
       "topic": "Deployment and production workflows",
       "count": 22,
-      "summary": "22 representative questions mapped to Week 12, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
+      "summary": "23 representative questions mapped to Week 12, with complete statements, options, code images and diagrams. Repeated patterns and numeric-only variants are excluded; distinct concepts and edge cases are retained.",
       "topics": [
         "Hosting, WSGI and server environments",
         "Git, dependencies and deployment workflows",
