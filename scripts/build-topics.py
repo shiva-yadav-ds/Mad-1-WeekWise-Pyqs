@@ -143,12 +143,17 @@ def topic_tex(week, groups, names):
            "% the grey line stays with its question: inside the question's own block\n"
            "\\newcommand{\\origin}{}\\newcommand{\\plainhead}{}\\let\\plainhead\\qhead\n"
            "\\renewcommand{\\qhead}[2]{\\par\\noindent{\\small\\textsf{\\textcolor{black!60}{\\origin}}}\\par\\nopagebreak\\vspace{-2pt}\\plainhead{#1}{#2}}\n"
+           "% the first question below a topic's heading starts there, on a slightly longer page or going on on the next one\n"
+           "\\makeatletter\\newif\\iftopichead\\let\\plainneed\\hardneed\\renewcommand{\\hardneed}[1]{\\iftopichead\\global\\topicheadfalse\\else\\plainneed{#1}\\fi}\n"
+           "\\renewenvironment{qblock}{\\par\\setbox0\\vbox\\bgroup}{\\par\\egroup\\dimen@=\\dimexpr\\ht0+\\dp0\\relax"
+           "\\iftopichead\\ifdim\\dimen@>\\dimexpr\\pagegoal-\\pagetotal\\relax\\dimen@ii=\\dimexpr\\dimen@-\\pagegoal+\\pagetotal+1pt\\relax\\ifdim\\dimen@ii<40pt\\enlargethispage{\\dimen@ii}\\else\\dimen@=\\textheight\\fi\\fi\\fi"
+           "\\ifdim\\dimen@<0.97\\textheight\\hardneed{\\dimen@}\\box0\\else\\hardneed{0.5\\textheight}\\unvbox0\\fi\\par}\\makeatother\n"
            "\\begin{document}\n"]
     for i, (topic, questions) in enumerate(groups):
         n = len(questions)
         out.append(("\\newpage\n" if i else "")
                    + f"\\noindent{{\\Large\\sffamily\\bfseries {printed(names[topic])}}}\\label{{topic:{topic}}}\\par\\nobreak\n"
-                   + f"\\noindent{{\\small\\textsf{{\\textcolor{{black!60}}{{Week {week} \\textperiodcentered{{}} {n} question{'s' if n > 1 else ''}}}}}}}\\par\\nobreak\\vspace{{12pt}}\n")
+                   + f"\\noindent{{\\small\\textsf{{\\textcolor{{black!60}}{{Week {week} \\textperiodcentered{{}} {n} question{'s' if n > 1 else ''}}}}}}}\\par\\nobreak\\vspace{{12pt}}\\topicheadtrue\n")
         for q in questions:
             line = q["exam"] + (" \\textperiodcentered{} Also: " + "; ".join(printed(names[t]) for t in q["also"]) if q["also"] else "")
             out.append(f"\\renewcommand{{\\origin}}{{{line}}}%\n{q['tex']}\n\\vspace{{10pt}}\n")
